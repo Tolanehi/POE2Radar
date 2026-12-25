@@ -1,0 +1,112 @@
+POE2Radar.Research
+==================
+Attached to PathOfExileSteam (PID 39920)
+Main module base: 0x00007FF7C5F30000  size: 0x5406000
+
+Pattern: Guarded\s+by\s+(?<n>\d{1,3})\s+packs?\s+of\s+Rare\s+Monsters
+Min packs: 1; label root depth 4
+Hover chain: InGameState+0x2F0 -> +0x3F0 -> +0xA8; UiRoot +0x308; Text +0x358
+Hover ONE strongbox now. 20 samples, 250 ms apart.
+
+[  0] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 12 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  1] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  2] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  3] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 6 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  4] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 25 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  5] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 4 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  6] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  7] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  8] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[  9] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 7 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 10] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 6 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 11] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 4 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 12] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 13] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 14] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 4 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 15] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 16] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 17] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 18] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+[ 19] ModAbsent          entity=0x368BC658100 cursor=(1096,370) box=(1078,446) win=1920x1009 visited=961 5 ms
+          "Ornate Strongbox" packs=0 rect=(1398,-314,260x103) dist=731 cursorInside=False
+          "Ornate Strongbox" packs=0 rect=(1127,-586,260x56) dist=977 cursorInside=False
+          "Scorched Armourer's Strongbox of Monstrous Treas" packs=0 rect=(1048,-52,711x125) dist=374 cursorInside=False
+        * "Arcane Strongbox" packs=0 rect=(949,348,260x56) dist=42 cursorInside=True
+
+Summary: ModAbsent=20

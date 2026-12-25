@@ -1,0 +1,14 @@
+POE2Radar.Research
+==================
+Attached to PathOfExileSteam (PID 39920)
+Main module base: 0x00007FF7C5F30000  size: 0x5406000
+
+GameUi 0x369BA3DC810  (Text@+0x358, Flags@+0x168)
+Dumping visible text elements matching "Effectiveness".
+
+  [8.0.0.67.0.1.3.3] 0x369D46CBE90 flags=0x00502EF1  "30% increased [MonsterEffectiveness|Effectiveness] of Strongbox Monsters"
+  [8.0.0.74.0.1.3.3] 0x369D44828F0 flags=0x00502EF1  "16% increased [MonsterEffectiveness|Effectiveness] of Strongbox Monsters"
+  [8.0.0.75.0.1.3.3] 0x369D488A0B0 flags=0x00502EF1  "17% increased [MonsterEffectiveness|Effectiveness] of Strongbox Monsters"
+  [8.0.1.0.0.1.3.3] 0x369D434E100 flags=0x00502EF1  "48% increased [MonsterEffectiveness|Effectiveness] of Strongbox Monsters"
+
+4 visible text element(s).
